@@ -1,32 +1,32 @@
-# Hi 👋, I'm Matheus Venâncio Scomparim
+# Olá 👋, eu sou o Matheus Venâncio Scomparim
 
-🚀 **Backend Developer | Java, Kotlin & Spring Boot**  
-🇧🇷 São Paulo, Brazil
+🚀 **Desenvolvedor Backend | Java, Kotlin e Spring Boot**  
+🇧🇷 São Paulo, Brasil
 
-I'm a **backend development intern on the vehicle financing team at Banco Toyota do Brasil**, where I work on REST APIs, service integrations, and automated tests.
+Sou **estagiário de desenvolvimento backend no time de Financiamentos do Banco Toyota do Brasil**, onde trabalho com APIs REST, integrações entre serviços e testes automatizados.
 
-I hold a **B.S. in Computer Science from Centro Universitário FEI**. I started my career in IT support and infrastructure before moving into software development.
+Sou **bacharel em Ciência da Computação pelo Centro Universitário FEI**. Comecei minha carreira em suporte e infraestrutura de TI antes de migrar para o desenvolvimento de software.
 
 ---
 
-## 🌐 Where to find me
+## 🌐 Onde me encontrar
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/matheus-vsm)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/matheus-v-275924208/)
 
 ---
 
-## 🧠 What I do
+## 🧠 O que eu faço
 
-- 🏗️ Build and maintain REST APIs with Java, Kotlin, and Spring Boot.
-- 🧩 Work with business rules in vehicle financing services and use hexagonal architecture to organize backend code.
-- 🔐 Implement authentication and authorization with Spring Security and JWT.
-- 🔄 Integrate services through REST and asynchronous messaging with Kafka and RabbitMQ.
-- 🧪 Write unit and integration tests with JUnit 5, Mockito, and Spring Boot Test.
+- 🏗️ Desenvolvo e mantenho APIs REST com Java, Kotlin e Spring Boot.
+- 🧩 Trabalho com regras de negócio de financiamento de veículos e uso arquitetura hexagonal para organizar o código do backend.
+- 🔐 Implemento autenticação e autorização com Spring Security e JWT.
+- 🔄 Integro serviços via REST e mensageria assíncrona com Kafka e RabbitMQ.
+- 🧪 Escrevo testes unitários e de integração com JUnit 5, Mockito e Spring Boot Test.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tecnologias
 
 ### Backend
 
@@ -36,7 +36,7 @@ I hold a **B.S. in Computer Science from Centro Universitário FEI**. I started 
 ![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=16220F)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 
-### Databases & Messaging
+### Bancos de dados e mensageria
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -44,7 +44,7 @@ I hold a **B.S. in Computer Science from Centro Universitário FEI**. I started 
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-B74700?style=for-the-badge&logo=rabbitmq&logoColor=white)
 
-### Testing, DevOps & Tools
+### Testes, DevOps e ferramentas
 
 ![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=101010)
 ![Mockito](https://img.shields.io/badge/Mockito-52662A?style=for-the-badge&logoColor=white)
@@ -56,27 +56,27 @@ I hold a **B.S. in Computer Science from Centro Universitário FEI**. I started 
 
 ---
 
-## 📌 Featured Project
+## 📌 Projeto em destaque
 
 **[Sistema Salgados da Lúcia](https://github.com/matheus-vsm/SistemaSalgadosDaLucia)**
 
-I built a web app for a family-run food business to manage orders, customers, inventory, and purchases in one place. It uses **Java 21, Spring Boot, and MySQL** on the backend, with a web interface built in **HTML, CSS, and JavaScript**.
+Desenvolvi um sistema web para uma salgadaria familiar gerenciar pedidos, clientes, estoque e compras em um só lugar. O backend usa **Java 21, Spring Boot e MySQL**, e a interface web foi feita com **HTML, CSS e JavaScript**.
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Estatísticas do GitHub
 
 <p align="left">
   <a href="https://github.com/matheus-vsm?tab=repositories">
-    <img height="160" alt="Matheus's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=matheus-vsm&amp;show_icons=true&amp;theme=tokyonight" />
+    <img height="160" alt="Estatísticas do Matheus no GitHub" src="https://github-readme-stats.vercel.app/api?username=matheus-vsm&amp;show_icons=true&amp;theme=tokyonight&amp;locale=pt-br" />
   </a>
   <a href="https://github.com/matheus-vsm#contributions">
-    <img height="160" alt="Matheus's GitHub contribution history and streak" src="https://github-readme-streak-stats.herokuapp.com/?user=matheus-vsm&amp;theme=tokyonight" />
+    <img height="160" alt="Histórico e sequência de contribuições do Matheus no GitHub" src="https://github-readme-streak-stats.herokuapp.com/?user=matheus-vsm&amp;theme=tokyonight&amp;locale=pt_BR" />
   </a>
 </p>
 
 ---
 
-## 🚀 Philosophy
+## 🚀 Como eu trabalho
 
-> I start by understanding how people do their work. Then I turn that workflow into clear business rules and use tests to keep those rules working as the system changes.
+> Primeiro, procuro entender como as pessoas trabalham no dia a dia. A partir disso, traduzo o processo em regras de negócio claras e uso testes para verificar se elas continuam funcionando à medida que o sistema evolui.
